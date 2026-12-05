@@ -1,8 +1,15 @@
-# React + Vite
+# OmniTask
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A task and assignment platform for learners. Users sign up, browse and explore tasks, and manage their own work from a profile page.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React, Vite, React Router, TanStack Query, Tailwind CSS with Radix UI primitives, Framer Motion and Firebase Authentication. The API lives in [OmniTask-server](https://github.com/omayerhamdi/OmniTask-server).
+
+## Run it locally
+
+```sh
+npm install
+cp .env.example .env   # add your own Firebase web app keys
+npm run dev
+```
